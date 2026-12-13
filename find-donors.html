@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse example blood donor profiles by blood group and location.">
+    <title>
+      Find donors | LifeLink
+    </title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">
+      Skip to main content
+    </a>
+    <!-- Site header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="LifeLink home">
+          <span class="brand-mark" aria-hidden="true">+</span><span>LifeLink</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="find-donors.html" aria-current="page">
+            Find donors
+          </a>
+          <a href="requests.html">
+            Blood requests
+          </a>
+          <a href="about.html">
+            How it works
+          </a>
+        </nav>
+        <div class="header-actions">
+          <a class="button button-quiet button-small" href="register.html">
+            Become a donor
+          </a>
+          <a class="button button-primary button-small" href="request-blood.html">
+            Request blood
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- Main content -->
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">
+            Donor directory
+          </p>
+          <h1>
+            Find a blood donor
+          </h1>
+          <p>
+            Browse example donor profiles by blood group and area. Always confirm availability and next steps directly with the donor and healthcare facility.
+          </p>
+          <div class="breadcrumb">
+            <a href="index.html">
+              Home
+            </a>
+            <span aria-hidden="true">/</span><span aria-current="page">Find donors</span>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container directory-layout">
+          <aside class="filter-panel" aria-labelledby="filter-title">
+            <h2 id="filter-title">
+              Search donors
+            </h2>
+            <p class="muted-copy">
+              Choose the details you are looking for.
+            </p>
+            <form action="#donor-results" method="get">
+              <div class="field">
+                <label for="blood-group">Blood group</label>
+                <select id="blood-group" name="blood-group">
+                  <option value="">
+                    All blood groups
+                  </option>
+                  <option>
+                    A+
+                  </option>
+                  <option>
+                    A−
+                  </option>
+                  <option>
+                    B+
+                  </option>
+                  <option>
+                    B−
+                  </option>
+                  <option>
+                    AB+
+                  </option>
+                  <option>
+                    AB−
+                  </option>
+                  <option>
+                    O+
+                  </option>
+                  <option>
+                    O−
+                  </option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="location">Location</label>
+                <input id="location" name="location" type="search" placeholder="Town or area" autocomplete="address-level2">
+              </div>
+              <button class="button button-primary button-full" type="submit">
+                Show matching donors
+              </button>
+              <p class="form-note">
+                This visual prototype uses sample listings; search is not connected to a live donor database.
+              </p>
+            </form>
+          </aside>
+          <div class="results-area" id="donor-results">
+            <div class="results-heading">
+              <div>
+                <p class="eyebrow">
+                  Example directory
+                </p>
+                <h2>
+                  Donors near you
+                </h2>
+              </div>
+              <span class="results-count">4 sample profiles</span>
+            </div>
+            <p class="notice notice-demo">
+              <strong>Sample profiles:</strong> Names and details below are fictional examples for the student project.
+            </p>
+            <div class="donor-grid">
+              <article class="donor-card">
+                <div class="donor-card-head">
+                  <span class="blood-badge">O−</span><span class="availability"><span class="status-dot" aria-hidden="true"></span> Available</span>
+                </div>
+                <h3>
+                  Alex N.
+                </h3>
+                <p class="request-place">
+                  Molyko, Buea
+                </p>
+                <p class="donor-detail">
+                  Last donation: 4 months ago
+                </p>
+                <a class="button button-outline button-full" href="request-blood.html">
+                  Prepare a request
+                </a>
+              </article>
+              <article class="donor-card">
+                <div class="donor-card-head">
+                  <span class="blood-badge blood-badge-rose">A+</span><span class="availability"><span class="status-dot" aria-hidden="true"></span> Available</span>
+                </div>
+                <h3>
+                  Marie T.
+                </h3>
+                <p class="request-place">
+                  Mile 17, Buea
+                </p>
+                <p class="donor-detail">
+                  Last donation: 6 months ago
+                </p>
+                <a class="button button-outline button-full" href="request-blood.html">
+                  Prepare a request
+                </a>
+              </article>
+              <article class="donor-card">
+                <div class="donor-card-head">
+                  <span class="blood-badge blood-badge-gold">B+</span><span class="availability"><span class="status-dot status-dot-muted" aria-hidden="true"></span> Check availability</span>
+                </div>
+                <h3>
+                  Daniel E.
+                </h3>
+                <p class="request-place">
+                  Limbe Town
+                </p>
+                <p class="donor-detail">
+                  Last donation: 5 months ago
+                </p>
+                <a class="button button-outline button-full" href="request-blood.html">
+                  Prepare a request
+                </a>
+              </article>
+              <article class="donor-card">
+                <div class="donor-card-head">
+                  <span class="blood-badge blood-badge-lilac">AB+</span><span class="availability"><span class="status-dot" aria-hidden="true"></span> Available</span>
+                </div>
+                <h3>
+                  Ruth K.
+                </h3>
+                <p class="request-place">
+                  Mutengene
+                </p>
+                <p class="donor-detail">
+                  Last donation: 7 months ago
+                </p>
+                <a class="button button-outline button-full" href="request-blood.html">
+                  Prepare a request
+                </a>
+              </article>
+            </div>
+            <div class="notice notice-soft">
+              <strong>Important:</strong> Donor compatibility and eligibility must be confirmed by a qualified healthcare professional. Do not use this student prototype for medical decisions.
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Site footer -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand brand-footer" href="index.html">
+          <span class="brand-mark" aria-hidden="true">+</span><span>LifeLink</span>
+        </a>
+        <p>
+          Connecting people through community support.
+        </p>
+        <nav aria-label="Footer navigation">
+          <a href="find-donors.html">
+            Find donors
+          </a>
+          <a href="requests.html">
+            Requests
+          </a>
+          <a href="about.html">
+            About
+          </a>
+          <a href="about.html#contact">
+            Contact
+          </a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 LifeLink · Student project</span><span>Example listings only.</span>
+      </div>
+    </footer>
+  </body>
+</html>

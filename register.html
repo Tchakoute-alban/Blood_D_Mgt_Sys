@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Create a sample donor profile for the LifeLink community.">
+    <title>
+      Become a donor | LifeLink
+    </title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">
+      Skip to main content
+    </a>
+    <!-- Site header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="LifeLink home">
+          <span class="brand-mark" aria-hidden="true">+</span><span>LifeLink</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="find-donors.html">
+            Find donors
+          </a>
+          <a href="requests.html">
+            Blood requests
+          </a>
+          <a href="about.html">
+            How it works
+          </a>
+        </nav>
+        <div class="header-actions">
+          <a class="button button-quiet button-small" href="register.html" aria-current="page">
+            Become a donor
+          </a>
+          <a class="button button-primary button-small" href="request-blood.html">
+            Request blood
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- Main content -->
+    <main id="main-content">
+      <section class="page-hero page-hero-compact">
+        <div class="container">
+          <p class="eyebrow">
+            Join the community
+          </p>
+          <h1>
+            Become a donor
+          </h1>
+          <p>
+            Share a few details so people in your area can find your sample profile.
+          </p>
+          <div class="breadcrumb">
+            <a href="index.html">
+              Home
+            </a>
+            <span aria-hidden="true">/</span><span aria-current="page">Donor registration</span>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container form-layout">
+          <div class="form-intro">
+            <p class="eyebrow">
+              Your details
+            </p>
+            <h2>
+              Make it easier to offer help.
+            </h2>
+            <p>
+              Complete the form to preview the donor registration interface. In the finished system, your group can connect this form to its chosen backend.
+            </p>
+            <div class="notice notice-soft">
+              <strong>Your health comes first.</strong> Registering here does not determine medical eligibility. A healthcare professional should advise on donation.
+            </div>
+            <a class="text-link" href="about.html">
+              Read how the platform works <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <form class="form-card" action="#" method="post">
+            <p class="form-required">
+              <span aria-hidden="true">*</span> Required field
+            </p>
+            <fieldset>
+              <legend>
+                Personal information
+              </legend>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="first-name">First name <span aria-hidden="true">*</span></label>
+                  <input id="first-name" name="first_name" type="text" autocomplete="given-name" required>
+                </div>
+                <div class="field">
+                  <label for="last-name">Last name <span aria-hidden="true">*</span></label>
+                  <input id="last-name" name="last_name" type="text" autocomplete="family-name" required>
+                </div>
+                <div class="field">
+                  <label for="donor-email">Email address <span aria-hidden="true">*</span></label>
+                  <input id="donor-email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label for="donor-password">Create a password <span aria-hidden="true">*</span></label>
+                  <input id="donor-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+                </div>
+                <div class="field">
+                  <label for="donor-phone">Phone number <span aria-hidden="true">*</span></label>
+                  <input id="donor-phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+                <div class="field">
+                  <label for="donor-birth-date">Date of birth <span aria-hidden="true">*</span></label>
+                  <input id="donor-birth-date" name="birth_date" type="date" autocomplete="bday" required>
+                </div>
+                <div class="field">
+                  <label for="donor-blood-group">Blood group <span aria-hidden="true">*</span></label>
+                  <select id="donor-blood-group" name="blood_group" required>
+                    <option value="">
+                      Select blood group
+                    </option>
+                    <option>
+                      A+
+                    </option>
+                    <option>
+                      A−
+                    </option>
+                    <option>
+                      B+
+                    </option>
+                    <option>
+                      B−
+                    </option>
+                    <option>
+                      AB+
+                    </option>
+                    <option>
+                      AB−
+                    </option>
+                    <option>
+                      O+
+                    </option>
+                    <option>
+                      O−
+                    </option>
+                    <option>
+                      Not sure
+                    </option>
+                  </select>
+                </div>
+                <div class="field field-span">
+                  <label for="donor-location">Town or area <span aria-hidden="true">*</span></label>
+                  <input id="donor-location" name="location" type="text" autocomplete="address-level2" placeholder="For example, Molyko, Buea" required>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>
+                Availability
+              </legend>
+              <p class="fieldset-hint">
+                Can people contact you about a donation?
+              </p>
+              <div class="choice-row">
+                <label class="choice">
+                <input type="radio" name="availability" value="available" required>
+                <span>Yes, I may be available</span></label><label class="choice">
+                <input type="radio" name="availability" value="check-first">
+                <span>Please check with me first</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="donor-note">Anything else you would like to share <span class="optional">(optional)</span></label>
+              <textarea id="donor-note" name="note" rows="3" placeholder="Add a short note">
+              </textarea>
+            </div>
+            <label class="check-row">
+            <input type="checkbox" name="contact_consent" value="yes" required>
+            <span>I agree that this sample profile may display my contact details to people viewing the donor directory. <span aria-hidden="true">*</span></span></label>
+            <p class="notice notice-demo">
+              <strong>Frontend prototype:</strong> This form is not connected to a server and will not create or save an account.
+            </p>
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">
+                Create donor profile
+              </button>
+              <button class="button button-quiet" type="reset">
+                Clear form
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- Site footer -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand brand-footer" href="index.html">
+          <span class="brand-mark" aria-hidden="true">+</span><span>LifeLink</span>
+        </a>
+        <p>
+          Connecting people through community support.
+        </p>
+        <nav aria-label="Footer navigation">
+          <a href="find-donors.html">
+            Find donors
+          </a>
+          <a href="requests.html">
+            Requests
+          </a>
+          <a href="about.html">
+            About
+          </a>
+          <a href="about.html#contact">
+            Contact
+          </a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 LifeLink · Student project</span><span>Registration preview only.</span>
+      </div>
+    </footer>
+  </body>
+</html>
