@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="View sample blood stock levels by blood group on the Blood-Life dashboard.">
+  <title>Blood stock dashboard | Blood-Life</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="site-container header-inner">
+      <a class="brand" href="Welcome_Page.html">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span>Blood-Life</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="Welcome_Page.html">Home</a>
+        <a href="Donor_Form.html">Register</a>
+        <a href="bloodtype.html" aria-current="page">Blood stock</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <section class="page-heading dashboard-heading">
+      <p class="eyebrow">Blood-Life overview</p>
+      <h1>Blood stock dashboard</h1>
+      <p>Check the sample stock status shown for each blood group.</p>
+    </section>
+
+    <section class="dashboard-panel" aria-labelledby="stock-title">
+      <div class="dashboard-panel-heading">
+        <div>
+          <h2 id="stock-title">Stock by blood group</h2>
+          <p>Example levels for the student project</p>
+        </div>
+        <a class="button button-primary" href="Donor_Form.html">Register as a donor</a>
+      </div>
+
+      <div class="stock-tools">
+        <div class="stock-filters" role="group" aria-label="Filter stock items">
+          <div class="stock-tool-field">
+            <label for="stock-group-filter">Filter by blood group</label>
+            <select id="stock-group-filter">
+              <option value="all">All blood groups</option>
+              <option value="A+">A+</option>
+              <option value="A-">A−</option>
+              <option value="B+">B+</option>
+              <option value="B-">B−</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB−</option>
+              <option value="O+">O+</option>
+              <option value="O-">O−</option>
+            </select>
+          </div>
+          <div class="stock-tool-field">
+            <label for="stock-status-filter">Filter by status</label>
+            <select id="stock-status-filter">
+              <option value="all">All statuses</option>
+              <option value="full">Full</option>
+              <option value="half">50% left</option>
+              <option value="low">5% left</option>
+            </select>
+          </div>
+        </div>
+
+        <form id="add-stock-form" class="stock-add-form">
+          <h3>Add a demo stock item</h3>
+          <div class="stock-add-fields">
+            <div class="stock-tool-field">
+              <label for="new-stock-group">Blood group</label>
+              <select id="new-stock-group" required>
+                <option value="">Choose a group</option>
+                <option value="A+">A+</option>
+                <option value="A-">A−</option>
+                <option value="B+">B+</option>
+                <option value="B-">B−</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB−</option>
+                <option value="O+">O+</option>
+                <option value="O-">O−</option>
+              </select>
+            </div>
+            <div class="stock-tool-field">
+              <label for="new-stock-status">Stock status</label>
+              <select id="new-stock-status" required>
+                <option value="full">Full</option>
+                <option value="half">50% left</option>
+                <option value="low">5% left</option>
+              </select>
+            </div>
+            <button class="button button-primary" type="submit">Add item</button>
+          </div>
+        </form>
+        <p id="stock-feedback" class="stock-feedback" role="status" aria-live="polite"></p>
+      </div>
+
+      <ul class="stock-legend" aria-label="Stock level colors">
+        <li><span class="legend-dot stock-full" aria-hidden="true"></span> Full</li>
+        <li><span class="legend-dot stock-half" aria-hidden="true"></span> 50% left</li>
+        <li><span class="legend-dot stock-low" aria-hidden="true"></span> Low (5% left)</li>
+      </ul>
+
+      <div class="stock-dashboard">
+        <article class="stock-card" data-blood-group="A+" data-stock-status="full">
+          <h3>A+</h3>
+          <span class="stock-circle stock-full" role="img" aria-label="Full stock"></span>
+          <p>Full</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove A+ stock item">Remove</button>
+        </article>
+        <article class="stock-card" data-blood-group="A-" data-stock-status="half">
+          <h3>A−</h3>
+          <span class="stock-circle stock-half" role="img" aria-label="50 percent left"></span>
+          <p>50% left</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove A- stock item">Remove</button>
+        </article>
+        <article class="stock-card" data-blood-group="B+" data-stock-status="low">
+          <h3>B+</h3>
+          <span class="stock-circle stock-low" role="img" aria-label="Low stock"></span>
+          <p>5% left</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove B+ stock item">Remove</button>
+        </article>
+        <article class="stock-card" data-blood-group="B-" data-stock-status="full">
+          <h3>B−</h3>
+          <span class="stock-circle stock-full" role="img" aria-label="Full stock"></span>
+          <p>Full</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove B- stock item">Remove</button>
+        </article>
+        <article class="stock-card" data-blood-group="AB+" data-stock-status="half">
+          <h3>AB+</h3>
+          <span class="stock-circle stock-half" role="img" aria-label="50 percent left"></span>
+          <p>50% left</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove AB+ stock item">Remove</button>
+        </article>
+        <article class="stock-card" data-blood-group="AB-" data-stock-status="low">
+          <h3>AB−</h3>
+          <span class="stock-circle stock-low" role="img" aria-label="Low stock"></span>
+          <p>5% left</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove AB- stock item">Remove</button>
+        </article>
+        <article class="stock-card" data-blood-group="O+" data-stock-status="full">
+          <h3>O+</h3>
+          <span class="stock-circle stock-full" role="img" aria-label="Full stock"></span>
+          <p>Full</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove O+ stock item">Remove</button>
+        </article>
+        <article class="stock-card" data-blood-group="O-" data-stock-status="half">
+          <h3>O−</h3>
+          <span class="stock-circle stock-half" role="img" aria-label="50 percent left"></span>
+          <p>50% left</p>
+          <button class="remove-stock-button" type="button" aria-label="Remove O- stock item">Remove</button>
+        </article>
+      </div>
+
+      <p id="stock-empty" class="empty-results" hidden>No stock items match these filters.</p>
+
+      <p class="notice"><strong>Important:</strong> These are sample levels, not live hospital inventory. Contact a blood bank or healthcare facility to confirm current availability.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-container footer-inner">
+      <a class="brand brand-footer" href="Welcome_Page.html"><span class="brand-mark" aria-hidden="true">+</span><span>Blood-Life</span></a>
+      <p>Student project · Blood donor information</p>
+    </div>
+  </footer>
+</body>
+</html>
